@@ -9,3 +9,6 @@ reportlab>=4.2,<5
 # tests
 pytest>=8,<9
 httpx>=0.27,<0.29
+
+# base PostgreSQL en ligne
+psycopg[binary]>=3.2,<4

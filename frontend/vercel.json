@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/templates/index.html" },
+    { "source": "/api/:path*", "destination": "https://REMPLACER-PAR-TON-SERVICE.onrender.com/api/:path*" }
+  ]
+}
