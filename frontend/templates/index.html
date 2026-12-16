@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr" data-bs-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartHotel 360</title>
+  <link rel="stylesheet" href="/static/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="/static/vendor/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/static/css/app.css?v=2">
+</head>
+<body>
+  <div id="auth" class="auth d-none"></div>
+  <div id="shell" class="d-none">
+    <aside id="side">
+      <div class="brand"><i class="bi bi-building-fill-gear"></i><div><b>SmartHotel 360</b><small>Intelligent Hotel Management System</small></div></div>
+      <nav id="nav"></nav>
+      <div class="who"><span id="who"></span><button class="btn btn-sm btn-outline-light" id="logout">Déconnexion</button></div>
+    </aside>
+    <main>
+      <header>
+        <button class="btn btn-light d-lg-none" id="burger" aria-label="Menu"><i class="bi bi-list"></i></button>
+        <h1 id="title"></h1>
+        <a id="bell" class="bell" href="#/alerts" title="Alertes actives"><i class="bi bi-bell-fill"></i><span id="bellN"></span></a>
+        <div id="ctl" class="seg" role="group" aria-label="Mode de pilotage"><button data-ctl="manual" title="Boutons de commande et banc de simulation"><i class="bi bi-hand-index-thumb"></i>Manuel</button><button data-ctl="auto" title="Présenter une carte RFID : le reste est automatique"><i class="bi bi-robot"></i>Automatique</button></div>
+        <span id="mode" class="mode"></span>
+      </header>
+      <div id="view"></div>
+    </main>
+  </div>
+  <dialog id="dlg"></dialog>
+  <div id="toast" role="status"></div>
+  <script src="/static/vendor/bootstrap.bundle.min.js"></script>
+  <script src="/static/vendor/chart.umd.js"></script>
+  <script src="/static/js/scene.js?v=2"></script>
+  <script src="/static/js/app.js?v=2"></script>
+</body>
+</html>
